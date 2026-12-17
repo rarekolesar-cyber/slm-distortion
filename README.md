@@ -1,5 +1,7 @@
 # slm-distortion
 
+[![tests](https://github.com/rarekolesar-cyber/slm-distortion/actions/workflows/tests.yml/badge.svg)](https://github.com/rarekolesar-cyber/slm-distortion/actions/workflows/tests.yml)
+
 Predict how a metal part will warp in laser powder bed fusion (SLM, LPBF), and get an STL corrected in the opposite direction. Plain Python, no commercial solver.
 
 ![Demo bracket, predicted distortion before and after compensation](docs/preview.png)
