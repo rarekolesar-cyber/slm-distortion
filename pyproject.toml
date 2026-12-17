@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slm-distortion"
+version = "0.1.0"
+description = "Predict and compensate SLM / LPBF distortion from an STL, with the inherent strain method"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Rare Kolesar", email = "svetozar@rarekolesar.com" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.12"]
+keywords = ["3d-printing", "additive-manufacturing", "stl", "slm", "lpbf", "simulation", "inherent-strain"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+slm-distortion = "slm_distortion:main"
+
+[project.urls]
+Homepage = "https://rarekolesar.com/en/"
+Repository = "https://github.com/rarekolesar-cyber/slm-distortion"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["slm_distortion"]
